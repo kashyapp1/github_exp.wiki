@@ -10,7 +10,6 @@ https://github.com/kashyapp1/github_exp/blob/main/ls1.csh
 | ls *                                       | Display directories with sub-directories | 
 | ls -a                                      | Display hidden files/directories inside 
                                                working directory                        |
-
 | ls -l                                      | List the contains of directories in table
                                                format                                   |
 | ls -la                                     | List the contains of directories 
