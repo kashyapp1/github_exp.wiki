@@ -16,3 +16,7 @@ https://github.com/kashyapp1/github_exp/blob/main/ls1.csh
 | ls -R                                      | List all files & directories with their corresponding subdirectories down to last file|
 | ls -r                                      | Display file/directories in reverse alphabetical order                                |
 | ls -S                                      | Display file lists according to their size                                            |
+| ls -lt                                     | Sort the list by displaying modified files at top                                     |
+| ls -ltr                                    | Sort the list by displaying modified files at bottom                                  |
+| ls /                                       | Display the contents under root directory                                             |
+| ls ~                                       | List the contents under home directory                                                |
