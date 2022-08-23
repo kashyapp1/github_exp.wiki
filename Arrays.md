@@ -12,6 +12,7 @@ In fixed size array / Static arrays, array size will be constant throughout the 
 Static arrays has two types: 1) Packed Arrays 2) Unpacked Arrays.
 
 ### Packed Arrays:
+---
 A packed array is one where the dimensions of the array is declared before the array name. 
 
 **Note:-** It can be made of any single bit data types bit, logic and reg. we can't use multi bits data types for packed arrays.
