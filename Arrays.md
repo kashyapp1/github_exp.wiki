@@ -20,10 +20,10 @@ A packed array is one where the dimensions of the array is declared before the a
  
 **Syntax:-** <data_type> <dimensions (optional)> <array_name>
 
-** Some Points about packed arrays:**
+**Some Points about packed arrays:**
 
-1) If a packed array is declared as signed, then the array viewed as a single vector shall be signed. The individual elements of the array are unsigned unless they are of a named type declared as signed.
-2) The maximum size of a packed array can be limited, but shall be at least 65536 (2^16) bits.
+*  If a packed array is declared as signed, then the array viewed as a single vector shall be signed. The individual elements of the array are unsigned unless they are of a named type declared as signed.
+* The maximum size of a packed array can be limited, but shall be at least 65536 (2^16) bits.
 
 **Applications of packed arrays:**
 
@@ -38,10 +38,10 @@ A unpacked array is one where the dimensions of the array is declared after the 
 
 **Some Points about unpacked arrays:**
 
-1) They can be of any data type.
-2) If an unpacked array is declared as signed, then this applies to the individual elements of the array, since the whole array cannot be viewed as a single vector.
-3) The unpacked dimensions can be arranged in memory in any way that the simulator chooses – does not have to be contiguous.
-4) They could be fixed-size arrays, dynamic arrays, associative arrays or queues.
+* They can be of any data type.
+* If an unpacked array is declared as signed, then this applies to the individual elements of the array, since the whole array cannot be viewed as a single vector.
+* The unpacked dimensions can be arranged in memory in any way that the simulator chooses – does not have to be contiguous.
+* They could be fixed-size arrays, dynamic arrays, associative arrays or queues.
 
 **Applications of unpacked arrays:**
 
@@ -56,9 +56,9 @@ A dynamic array is an unpacked array whose size can be set or changed at run tim
 
 **Some Points about unpacked arrays:**
 
-1) The default size of an un-initialized dynamic array is 0.
-2) Dynamic arrays support all variable data types as element types, including arrays.
-3) An out-of-bound access in a dynamic array leads to a run-time error.
+* The default size of an un-initialized dynamic array is 0.
+* Dynamic arrays support all variable data types as element types, including arrays.
+* An out-of-bound access in a dynamic array leads to a run-time error.
 
 **Dynamic Arrays Methods cheat sheet:**
 
@@ -77,10 +77,34 @@ A dynamic array that can be allocated and re-sized during simulation will avoid 
 
 ## Associative Arrays:
 
+An associative array is an unpacked array data-type. It does not have any storage allocated until it is used, and the index type used to access elements is not restricted to integers.
+
+**Syntax:-** <data_type> array_name [index_type]
+
+where, index type is any data type or it's wildcard "*".
+
+**Some Points about unpacked arrays:**
+
+* Associative array elements are unpacked.
+* It can be stored by the simulator as a hash (lookup) table for extremely fast access of its elements. A hash table contains an array of groups of elements. A function called hash function generates a unique key to compute the index into this array, from which the correct array element value is obtained.
+* Elements in an associative array can be accessed in a similar way as those in a one-dimensional array.
+* If an attempt is made to read an invalid (non-existent) associative array entry, then the simulator will issue a warning and will return the value ‘x’ for a 4-state integral type or a value ‘0’ for a 2-state integral type.
+
+**Associative Arrays Methods cheat sheet:**
+
+Sr. No| Function | Description
+|-- | -- | --
+1|function int num () | Returns the number of entries in the associative array
+2|function int size () | Also returns the number of entries, if empty 0 is returned
+3|function void delete ([input index]) | index when specified deletes the entry at that index, else the whole array is deleted
+4|function int exists (input index) | Checks whether an element exists at specified index; returns 1 if it does, else 0
+5|function int first (ref index) | Assigns to the given index variable the value of the first index; returns 0 for empty array
+6|function int last (ref index) | Assigns to given index variable the value of the last index; returns 0 for empty array
+7|function int next (ref index) | Finds the smallest index whose value is greater than the given index
+8|function int prev (ref index) | Finds the largest index whose value is smaller than the given index
 
 
+**Applications of associative arrays:**
 
-
-
-
+Associative arrays used to design Content Addressable Memories (CAMs). Random read or write tests for verification of memories could use associative arrays for storing data only for addresses which have been written. This would take up significantly much lesser memory than the entire array normally used in Verilog.
 
