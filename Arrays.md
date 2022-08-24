@@ -4,7 +4,7 @@ An array is a collection of elements, all of the same type, and accessed using i
 The below figure shows the different types of arrays used in System Verilog.
 ![arrays_sv](https://user-images.githubusercontent.com/110448056/186146778-a5174960-8e33-42df-845e-d1fd2bc1b1f3.png)
 
-                                                      Fig.1 Types of arrays in SV
+                                                     Fig.1 Types of arrays in SV
 
 ## Static Arrays(Fixed size arrays):
 In fixed size array / Static arrays, array size will be constant throughout the simulation, Once the array is declared no need to create it. By default, the array will be initialized with value ‘0’. In this type of arrays memories will be occupied during compilation stage and we can't able rellocate the memories at run time.
@@ -63,10 +63,12 @@ A dynamic array is an unpacked array whose size can be set or changed at run tim
 **Dynamic Arrays Methods cheat sheet:**
 
 Sr No. | **Methods**         | **description**                                                                   | 
-|:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
-1|new [value] | Sets the size of a dynamic array and initializes its elements or changes the size of the array at run-time. If the value is zero, the array shall become empty. If the value is negative, then it is an error.   |       
-2|int size() | The size() method returns the current size of a dynamic array or returns zero if the array has not been created| 
-3|  void delete() | The delete() method empties the array, resulting in a zero-sized array|
+|---|------------------------------------------ | -------------------------------------------------------------------------------------|
+1|constructor new [value] | Sets the size of a dynamic array and initializes its elements or changes the size of the array at run-time. If the value is zero, the array shall become empty. If the value is negative, then it is an error.   |       
+2|function int size() | The size() method returns the current size of a dynamic array or returns zero if the array has not been created| 
+3|function void delete() | The delete() method empties the array, resulting in a zero-sized array|
+
+                                Tabular.1. dynamic array methods
 
 
 **Applications of dynamic arrays:**
@@ -102,6 +104,8 @@ Sr. No| Function | Description
 6|function int last (ref index) | Assigns to given index variable the value of the last index; returns 0 for empty array
 7|function int next (ref index) | Finds the smallest index whose value is greater than the given index
 8|function int prev (ref index) | Finds the largest index whose value is smaller than the given index
+
+                                  Tabular.2. associative arrays methods
 
 
 **Applications of associative arrays:**
