@@ -19,6 +19,9 @@ A packed array is one where the dimensions of the array is declared before the a
  
 **Syntax:-** <data_type> <dimensions (optional)> <array_name>
 
+**Applications of packed arrays:**
+They are used to store packet structures on which bit-select and part-select operations could be performed
+
 
 
 
