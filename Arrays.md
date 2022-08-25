@@ -6,6 +6,15 @@ The below figure shows the different types of arrays used in System Verilog.
 
                                                      Fig.1 Types of arrays in SV
 
+## Arrays cheat sheet
+
+**Sr No.** | **Arrays Types**         | **Description**                                                                   | 
+|---|------------------------------------------ | -------------------------------------------------------------------------------------|
+1|Packed Array | Dimension of array declared before array name declaration |       
+2|Unpacked Array | Dimension of the array declared after array name declaration | 
+3|Dynamic Array | Memories will be allocated at run time |
+4|Associative Array | Memories allocated only when it is used and any index type is used for indexing the array |
+
 ## Static Arrays(Fixed size arrays):
 In fixed size array / Static arrays, array size will be constant throughout the simulation, Once the array is declared no need to create it. By default, the array will be initialized with value ‘0’. In this type of arrays memories will be occupied during compilation stage and we can't able to rellocate the memories at run time.
 
