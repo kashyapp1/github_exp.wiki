@@ -18,7 +18,7 @@ A packed array is one where the dimensions of the array is declared before the a
 
 **Note:-** It can be made of any single bit data types bit, logic and reg. we can't use multi bits data types for packed arrays.
  
-**Syntax:-** <data_type> <dimensions (optional)> <array_name>
+**Syntax:-**  [data_type] [dimensions] [array_name]
 
 **Some Points about packed arrays:**
 
@@ -34,7 +34,7 @@ They are used to store packet structures on which bit-select and part-select ope
 ### Unpacked Arrays:
 A unpacked array is one where the dimensions of the array is declared after the array name. In this multiple bits will be stored in different memory locations.
 
-**Syntax:-** <data_type> <array_name> <range>
+**Syntax:-**  [data_type] [array_name] [dimension]
 
 **Some Points about unpacked arrays:**
 
