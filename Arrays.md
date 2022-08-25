@@ -7,7 +7,7 @@ The below figure shows the different types of arrays used in System Verilog.
                                                      Fig.1 Types of arrays in SV
 
 ## Static Arrays(Fixed size arrays):
-In fixed size array / Static arrays, array size will be constant throughout the simulation, Once the array is declared no need to create it. By default, the array will be initialized with value ‘0’. In this type of arrays memories will be occupied during compilation stage and we can't able rellocate the memories at run time.
+In fixed size array / Static arrays, array size will be constant throughout the simulation, Once the array is declared no need to create it. By default, the array will be initialized with value ‘0’. In this type of arrays memories will be occupied during compilation stage and we can't able to rellocate the memories at run time.
 
 Static arrays has two types: 1) Packed Arrays 2) Unpacked Arrays.
 
@@ -18,7 +18,7 @@ A packed array is one where the dimensions of the array is declared before the a
 
 **Note:-** It can be made of any single bit data types bit, logic and reg. we can't use multi bits data types for packed arrays.
  
-**Syntax:-**  [data_type] [dimensions] [array_name]
+`Syntax:-`  [data_type] [dimensions] [array_name]
 
 **Some Points about packed arrays:**
 
@@ -34,7 +34,7 @@ They are used to store packet structures on which bit-select and part-select ope
 ### Unpacked Arrays:
 A unpacked array is one where the dimensions of the array is declared after the array name. In this multiple bits will be stored in different memory locations.
 
-**Syntax:-**  [data_type] [array_name] [dimension]
+`Syntax:-`  [data_type] [array_name] [dimension]
 
 **Some Points about unpacked arrays:**
 
@@ -52,7 +52,7 @@ They are used to model Random Access Memories (RAMs), Read Only Memories (ROMs) 
 ## Dynamic Arrays:
 A dynamic array is an unpacked array whose size can be set or changed at run time. The space for a dynamic array does not exist until the array is explicitly created at run-time. 
 
-**Syntax:-** <data_type> array_name []
+`Syntax:-` <data_type> array_name []
 
 **Some Points about unpacked arrays:**
 
@@ -81,7 +81,7 @@ A dynamic array that can be allocated and re-sized during simulation will avoid 
 
 An associative array is an unpacked array data-type. It does not have any storage allocated until it is used, and the index type used to access elements is not restricted to integers.
 
-**Syntax:-** <data_type> array_name [index_type]
+`Syntax:-` <data_type> array_name [index_type]
 
 where, index type is any data type or it's wildcard "*".
 
