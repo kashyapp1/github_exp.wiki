@@ -4,7 +4,7 @@
 
 **1) Fixed Arrays Over All Arrays:**
 
-* Fixed Arrays execute faster than all other types of arrays (i.e Associative arrays, dynamic arrays, queues) because it will store in uninitialized data segment (bss segment) of memory. and so it will consume less simulation time to execute. it will show in below figure.
+* Fixed Arrays execute faster than all other types of arrays (i.e Associative arrays, dynamic arrays, queues) because it will store in uninitialized data segment (bss segment) of memory. and so it will consume less simulation time to execute but all other types of arrays are use heap section of memory and so it's require more time. it will show in below figure.
 
 ![memory_segments](https://user-images.githubusercontent.com/110448056/188258335-c478ebd9-4785-415d-9873-cbf6269eecd4.png)
 
