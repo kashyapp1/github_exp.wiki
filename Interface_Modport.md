@@ -1,4 +1,4 @@
-**What is modport in interface?**
+# Modport:
 
 - Modport is used to groups and specifies the port directions to the wires/signals declared within the interface. modports are declared inside the interface with the keyword modport. 
 - modport is an abbreviation for module port.
@@ -6,7 +6,7 @@
 **Characteristics of modports:**
 
 * It can have, input, inout, output, and ref.
-* By specifying the port directions, modport provides access restrictions.
+* By specifying the port directions, modport provides access restrictions for signals.
 * The Interface can have any number of modports, the wire declared in the interface can be grouped in many modports.
 * We can't assign or drive the value of wire which is declared as modport input. it will give compilation error.
 
@@ -73,6 +73,14 @@
      end
     endmodule : tb
 
+Output of AND gate using interface is given below.
+
+![modport_andgate](https://user-images.githubusercontent.com/110448056/189105843-cc4578b3-8544-4062-af44-990ee2745450.png)
+
+                               Figure.1 AND gate Output
+
+**Github lab code link:**
+**Github lab output link:** 
 
 
 
