@@ -16,13 +16,15 @@
 * It is denoted by " |-> ".
 * If there is a match on the antecedent, then the consequent expression is evaluated in the **same clock cycle**.
 
+`example,`  
+    `property p;`  
+       `@(posedge clk) a |-> b;`  
+    `endproperty`  
+    `a: assert property(p);`  
 
-`example,`
+In the above example when a is high on the positive edge of clock cycle then b will be evaluated and based on that assertion will be passed or fail. 
 
-    property p;
-    @(posedge clk) a |-> b;
-    endproperty
-    a: assert property(p);
+
 
 
 
