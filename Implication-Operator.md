@@ -9,7 +9,7 @@
 
 ![implication](https://user-images.githubusercontent.com/110448056/193802210-e3e98236-bb66-457f-996f-e401f28752e4.png)
 
-                                 Fig.1 Implication Operators
+                                 Fig.1 Implication Operators in Assertions
 
 ## Overlapped implication:
 
@@ -18,10 +18,11 @@
 
 
 `example,`
-  `property p;`
-     `@(posedge clk) a |-> b;`
-  `endproperty`
-  `a: assert property(p);`
+
+    property p;
+    @(posedge clk) a |-> b;
+    endproperty
+    a: assert property(p);
 
 
 
