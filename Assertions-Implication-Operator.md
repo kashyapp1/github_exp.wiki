@@ -12,7 +12,7 @@
 
                                  Fig.1 Implication Operators in Assertions
 
-## Overlapped implication:
+## 1.Overlapped implication:
 
 - It is denoted by ` |-> `.
 - If there is a match on the antecedent, then the consequent expression is evaluated in the **same clock cycle**.
@@ -32,7 +32,7 @@ In the above example when a is high on the positive edge of clock cycle then b w
 
                        Fig.2 Overlapped Implication
 
-## Non-overlapped Implication:
+## 2.Non-overlapped Implication:
 
 - The non-overlapped implication is denoted by the symbol ` |=> `.
 - If there is a match on the antecedent, then the consequent expression is evaluated in the next clock cycle.
@@ -51,7 +51,7 @@ In the above example when a is high on the positive edge of clock cycle then b w
 
                 Fig.3 Non-Overlapped Implication
 
-### The implication with a fixed delay on the consequent
+### - The implication with a fixed delay on the consequent
 - Below property checks that, if signal “a” is high on a given positive clock edge, then signal “b” should be high after 2 clock cycles.
 - Fixed delay can be denoted as `##n` here n will specify the time.  
 
