@@ -32,7 +32,45 @@ In the above example when "a" is high on the positive edge of clock cycle then "
 
                        Fig.2 Overlapped Implication
 
+**Code snippet:**
 
+      module overlapped_assertion;
+      bit clk,a,b,valid;
+  
+      always #5 clk = ~clk; //clock generation
+  
+      //generating 'a'
+      initial begin
+        valid=1; a=1; b=1;
+       #15 a=1; b=0;
+       #10 b=1;
+       #10 b=0;
+       #10 a=0; b=1;
+        valid=0;
+       #15 a=1; b=0;
+       #100 $finish;
+      end
+     
+      // property definition
+      property p;
+        @(posedge clk) valid |-> (a ##3 b);
+      endproperty
+ 
+     //calling assert property
+       a_1: assert property(p)
+         $info("pass");
+         else
+          $info("fail");
+ 
+     endmodule
+
+**Output:**
+
+The below figure will shows the overlapped implication output. here, at 5ns first posedge comes and at that point valid and a both are high so it will check for b after 3 clock cycles at 35ns b is high so assertion passed if b is not high at that point then assertion is fail and this same process will be followed for other posedges till $finish is called.
+
+![overlapped](https://user-images.githubusercontent.com/110448056/194708087-0b23cfc2-2dea-4d64-9602-b26f49b47d89.png)
+
+                                    Fig.3 Output of overlapped implication
 ## Overlapped Implication Types:
 
 ### The implication with a fixed delay on the consequent
@@ -50,7 +88,7 @@ In the above example when "a" is high on the positive edge of clock cycle then "
 
 ![Fixed_delay](https://user-images.githubusercontent.com/113416660/194690924-c2068c21-e138-4561-8c4b-8e5648dfed9d.png)
 
-                 Fig.3 Fixed Delay  
+                 Fig.4 Fixed Delay  
 
 ### The implication with a sequence as an antecedent
 - Below property checks that, if the sequence seq_1 is true on a given positive edge of the clock, then start checking the seq_2 (“d” should be low, 2 
@@ -148,5 +186,12 @@ In the above example if signal “a” is high on a given positive clock edge, t
 
                 Fig.7 Non-Overlapped Implication
 
+**Output:**
+
+The below figure will shows the nonoverlapped implication output. here, at 5ns first posedge comes and at that point valid is high after one clock cycle at 15ns a is high so it will check for b after 3 clock cycles at 45ns b is high so assertion passed if b is not high at that point then assertion is fail and this same process will be followed for other posedges till $finish is called.
+
+![nonoverlapped](https://user-images.githubusercontent.com/110448056/194708174-59eaaa82-9ee6-40e6-b751-2aab13c86927.png)
+
+                                    Fig.3 Output of nonoverlapped implication
 
 
