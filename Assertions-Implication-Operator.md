@@ -14,8 +14,8 @@
 
 ## 1.Overlapped Implication
 
-- It is denoted by ` |-> `.
-- If there is a match on the antecedent, then the consequent expression is evaluated in the `same clock cycle.`
+- It is denoted by **|->**.
+- If there is a match on the antecedent, then the consequent expression is evaluated in the **same clock cycle**.
 
 **Syntax:-**  
 `<Anteceden> |-> <Consequent>`
@@ -34,8 +34,8 @@ In the above example when "a" is high on the positive edge of clock cycle then "
 
 ## 2.Non-overlapped Implication:
 
-- The non-overlapped implication is denoted by the symbol ` |=> `.
-- If there is a match on the antecedent, then the consequent expression is evaluated in the next clock cycle.
+- The non-overlapped implication is denoted by the symbol **|=>**.
+- If there is a match on the antecedent, then the consequent expression is evaluated in the **next clock cycle**.
 
 **Syntax:-**  
 `<Anteceden> |=> <Consequent>`
