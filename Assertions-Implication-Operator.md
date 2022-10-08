@@ -26,7 +26,7 @@
     `endproperty`  
     `a: assert property(p);`  
 
-In the above example when a is high on the positive edge of clock cycle then b will be evaluated and based on that assertion will be passed or fail.  
+In the above example when "a" is high on the positive edge of clock cycle then "b" will be evaluated and based on that assertion will be passed or fail.  
 
 ![OI](https://user-images.githubusercontent.com/113416660/194701363-d422f911-9f3e-45d5-9227-fc2f0c206c5c.png)
 
@@ -36,7 +36,6 @@ In the above example when a is high on the positive edge of clock cycle then b w
 
 - The non-overlapped implication is denoted by the symbol ` |=> `.
 - If there is a match on the antecedent, then the consequent expression is evaluated in the next clock cycle.
-- Below property checks that, if signal “a” is high on a given positive clock edge, then signal “b” should be high on the next clock edge.
 
 **Syntax:-**  
 `<Anteceden> |=> <Consequent>`
@@ -46,12 +45,14 @@ In the above example when a is high on the positive edge of clock cycle then b w
 `@(posedge clk) a |=>b;  `  
 `endproperty  `  
 `a: assert property( p );`  
+
+In the above example if signal “a” is high on a given positive clock edge, then signal “b” should be high on the next clock edge.  
  
 ![NOI](https://user-images.githubusercontent.com/113416660/194479830-28ba2119-5689-4dcd-8168-0a9997c03476.png)
 
                 Fig.3 Non-Overlapped Implication
 
-### - The implication with a fixed delay on the consequent
+* ### The implication with a fixed delay on the consequent
 - Below property checks that, if signal “a” is high on a given positive clock edge, then signal “b” should be high after 2 clock cycles.
 - Fixed delay can be denoted as `##n` here n will specify the time.  
 
