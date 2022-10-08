@@ -15,7 +15,7 @@
 ## 1.Overlapped Implication
 
 - It is denoted by ` |-> `.
-- If there is a match on the antecedent, then the consequent expression is evaluated in the **same clock cycle**.
+- If there is a match on the antecedent, then the consequent expression is evaluated in the `same clock cycle.`
 
 **Syntax:-**  
 `<Anteceden> |-> <Consequent>`
