@@ -12,7 +12,7 @@
 
                                  Fig.1 Implication Operators in Assertions
 
-## 1.Overlapped implication:
+## 1.Overlapped Implication
 
 - It is denoted by ` |-> `.
 - If there is a match on the antecedent, then the consequent expression is evaluated in the **same clock cycle**.
@@ -66,6 +66,8 @@ In the above example if signal “a” is high on a given positive clock edge, t
 `a: assert property(p);`  
 
 ![Fixed_delay](https://user-images.githubusercontent.com/113416660/194690924-c2068c21-e138-4561-8c4b-8e5648dfed9d.png)
+
+               Fig.4 Fixed Delay
   
 
 ### The implication with a sequence as an antecedent
@@ -103,6 +105,8 @@ In the above example if signal “a” is high on a given positive clock edge, t
 `a: assert property(p);`  
 
 ![Timing_windows](https://user-images.githubusercontent.com/113416660/194699792-4b945e11-4859-4cd6-a76e-e6ed94604225.png)  
+
+              Fig.5 Timing Window
 
 ### Overlapping timing window
 - Below property checks that, if signal “a” is high on a given positive clock edge, then signal “b” should be high in the same clock cycle or within 4 
