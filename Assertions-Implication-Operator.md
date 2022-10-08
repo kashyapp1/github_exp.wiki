@@ -18,7 +18,7 @@
 - If there is a match on the antecedent, then the consequent expression is evaluated in the **same clock cycle**.
 
 **Syntax:-**  
-`<Anteceden> |-> <Consequent>`
+`<Antecedent> |-> <Consequent>`
 
 **Example:-**    
     `property p;`  
@@ -38,7 +38,7 @@ In the above example when "a" is high on the positive edge of clock cycle then "
 - If there is a match on the antecedent, then the consequent expression is evaluated in the **next clock cycle**.
 
 **Syntax:-**  
-`<Anteceden> |=> <Consequent>`
+`<Antecedent> |=> <Consequent>`
 
 **Example :-**  
 `property p;`  
@@ -57,7 +57,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
 - Fixed delay can be denoted as `##n` here n will specify the time.  
 
 **Syntax:-**  
-`<Anteceden> |-> ##<value> <Consequent>`  
+`<Antecedent> |-> ##<value> <Consequent>`  
 
 **Example:-**  
 `property p;`  
@@ -94,7 +94,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
 - Below property checks that, if signal “a” is high on a given positive clock edge, then within 1 to 3 clock cycles, the signal “b” should be high.  
 
 **Syntax**  
-`<Anteceden> |-> ##[1:<value>] <Consequent>`  
+`<Antecedent> |-> ##[1:<value>] <Consequent>`  
 
 **Example:-**  
 `property p;`  
@@ -112,7 +112,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
   clock cycles.
 
 **Syntax:-**  
-`<Anteceden> |-> ##[0:<value>] <Consequent>`  
+`<Antecedent> |-> ##[0:<value>] <Consequent>`  
 
 **Example:-**  
 `property p;`  
@@ -132,7 +132,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
   cycle.
 
 **Syntax:-**  
-`<Anteceden> |-> ##[1:$] <Consequent>`  
+`<Antecedent> |-> ##[1:$] <Consequent>`  
 
 **Example:-**  
 `property p;`  
