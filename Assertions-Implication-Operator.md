@@ -1,4 +1,4 @@
-# Implication Operator:
+# Implication Operator
 - If we want the sequence to be checked only after “a” is high, this can be achieved by using the implication operator. The implication is equivalent to an if-then structure.  
 - The left-hand side of the implication is called the “antecedent” and the right-hand side is called the “consequent.”
 
@@ -67,8 +67,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
 
 ![Fixed_delay](https://user-images.githubusercontent.com/113416660/194690924-c2068c21-e138-4561-8c4b-8e5648dfed9d.png)
 
-               Fig.4 Fixed Delay
-  
+               Fig.4 Fixed Delay  
 
 ### The implication with a sequence as an antecedent
 - Below property checks that, if the sequence seq_1 is true on a given positive edge of the clock, then start checking the seq_2 (“d” should be low, 2 
@@ -106,7 +105,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
 
 ![Timing_windows](https://user-images.githubusercontent.com/113416660/194699792-4b945e11-4859-4cd6-a76e-e6ed94604225.png)  
 
-              Fig.5 Timing Window
+              Fig.5 Timing Window  
 
 ### Overlapping timing window
 - Below property checks that, if signal “a” is high on a given positive clock edge, then signal “b” should be high in the same clock cycle or within 4 
@@ -124,6 +123,8 @@ In the above example if signal “a” is high on a given positive clock edge, t
 
 ![Overlapping_timing_window](https://user-images.githubusercontent.com/113416660/194700106-4dc0af64-3d93-4abf-b0ce-c0f836036316.png)
 
+              Fig.6 Overlapping Timing Window
+
 ### Indefinite timing window
 - The upper limit of the timing window specified in the right-hand side can be defined with a “$” sign which implies that there is no upper bound for 
   timing. This is called the “eventuality” operator. The checker will keep checking for a match until the end of the simulation.
@@ -140,16 +141,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
 `endproperty`  
 `a: assert property(p);`   
 
+![Indefinite_timing_window](https://user-images.githubusercontent.com/113416660/194702648-6cba6922-c4a2-49c0-bfd5-473307da558d.png)
 
-
-
-
-
-
-
-
-
-
-
-
+               Fig.7 Indefinite Timing Window  
 
