@@ -52,7 +52,7 @@ In the above example if signal “a” is high on a given positive clock edge, t
 
                 Fig.3 Non-Overlapped Implication
 
-* ### The implication with a fixed delay on the consequent
+### The implication with a fixed delay on the consequent
 - Below property checks that, if signal “a” is high on a given positive clock edge, then signal “b” should be high after 2 clock cycles.
 - Fixed delay can be denoted as `##n` here n will specify the time.  
 
