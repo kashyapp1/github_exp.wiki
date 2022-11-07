@@ -186,3 +186,16 @@ Method | Description
     endclass
 
 
+
+Below figure shows the output of uvm_pool methods.  
+
+![uvm_pool1](https://user-images.githubusercontent.com/110443214/199717582-c87093f0-d025-4969-9ca4-a825efd5c71d.png)
+
+                                 Figure.1.Output of uvm_pool methods
+
+
+**Github lab link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_team_kachori/uvm_pool/pool_method/pool_method.sv  
+
+**Github log file link:** https://github.com/muneeb-mbytes/UVM_Course/blob/b7_team_kachori/uvm_pool/pool_method/pool_method.log
+
+---
