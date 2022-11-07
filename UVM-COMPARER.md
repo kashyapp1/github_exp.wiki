@@ -53,4 +53,29 @@ Method | Description
 **print_msg** | Causes the error count to be incremented and the message, msg, to be appended to the miscompares string (a newline is used to separate messages)
 
 
+## Methods definiations:
 
+1. **compare_field** :   virtual function bit compare_field (  
+                             string name,    
+                             uvm_bitstream_t lhs,  
+                             uvm_bitstream_t rhs,  
+                             int size,  
+                             uvm_radix_enum radix = UVM_NORADIX )
+
+
+2. **compare_field_int** :  virtual function bit compare_field (  
+                             string name,    
+                             uvm_bitstream_t lhs,  
+                             uvm_bitstream_t rhs,  
+                             int size,  
+                             uvm_radix_enum radix = UVM_NORADIX )  
+
+3. **compare_object** :  virtual function bit compare_field (  
+                             string name,    
+                             uvm_object lhs,  
+                             uvm_object rhs  )  
+
+4. **compare_string** :  virtual function bit compare_string (  
+                             string name,    
+                             string lhs,  
+                             string rhs  )
