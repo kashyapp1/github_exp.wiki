@@ -196,5 +196,6 @@ Below figure shows the output of uvm_comparer.
 
 **Github lab link:**  
 
-**Github log file link:** 
+**Github log file link:**  
+ 
 ---
