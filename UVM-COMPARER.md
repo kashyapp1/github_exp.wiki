@@ -63,6 +63,14 @@ Method | Description
                              uvm_radix_enum radix = UVM_NORADIX )
 
 
+Compares two integral values.
+name: used to store and print miscompare.
+lhs and rhs: used to compare left-hand and right-hand side objects
+size: indicates number of bis to compare. (size <= 4096)
+radix: used for reporting purposes. Default radix = HEX.
+
+
+
 2. **compare_field_int** :  virtual function bit compare_field (  
                              string name,    
                              uvm_bitstream_t lhs,  
