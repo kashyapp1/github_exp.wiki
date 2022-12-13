@@ -8,7 +8,13 @@ There are 3 types of AXI4-Interfaces (AMBA 4.0):
 
 AXI4 (Full AXI4): For high-performance memory-mapped requirements.  
 AXI4-Lite: For simple, low-throughput memory-mapped communication (for example, to and from control and status registers).  
-AXI4-Stream: For high-speed streaming data.  
+AXI4-Stream: For high-speed streaming data. 
+
+# Why AXI Required?
+
+* Read & write can have variables latencies.
+* Write address & data can be sen tat different times.
+* Read & Write might not be issuable every cycle  
 
 # AXI Protocol Features:
 
