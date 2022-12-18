@@ -274,9 +274,10 @@ The transaction variables related to JTAG protocol is shown in below snippet
 code_structure:  
          
          config_vars:
-         name: "<name>"
-         type: "<type>"
-         value: "value" 
+          - name: "<name>"
+            type: "<type>"
+            value: "value" 
+
 -name: signals related to setting the configuration to the defined protocol.  
 -type: Related to the type of data example: int_type, bit_type, byte_type.  
 -value: is provided, this will initialize the variable with the specified value at the beginning of simulation.  
