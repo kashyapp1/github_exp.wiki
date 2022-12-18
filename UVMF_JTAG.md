@@ -297,7 +297,7 @@ The configuration variables related to JTAG protocol is shown in below snippet
 
 **Output:**
 
-![jtag_output](https://user-images.githubusercontent.com/110448056/208285953-094d235c-276b-431f-9340-adc30d9ac72e.png)
+![jtag_output](https://user-images.githubusercontent.com/110448056/208287959-586b81c7-3c89-4a70-a06b-d5a8851a4d6e.png)
 
 Above figure shows the files generated in src/ folder for running the jtag_interface.yaml file and description of all those generated files given below.
 
