@@ -304,6 +304,21 @@ The configuration variables related to JTAG protocol is shown in below snippet
 Each UVMF agent contains an analysis_export named monitored_ap. Information observed during the protocol transfer by the monitor BFM are sent to the monitor class. The monitor class places the information within a UVM sequence item. The sequence item is then broadcasted from the agent’s
 analysis_port named `monitored_ap.`
 
+**Steps to generate UVMF code**
+
+*1.* Command to generate the JTAG Interface code  
+     `python $UVMF_HOME/UVMF_JTAG/yaml2uvmf.py jtag_interface.yaml`
+      $UVMF_HOME is a path from the root directory to the present UVMF_2022.3.
+      So, `python yaml2uvmf.py jtag_interface.yaml`
+     
+**Note:** By default the generated code will be placed in uvmf_template_output directory, but we can change the destination directory name using:   
+`python yaml2uvmf.py <yaml_files> --dest_dir=<dir_name>`  
+
+`--dest_dir=<dir_name>` - Override default destination directory of uvmf_template_output
+
+
+`python yaml2uvmf.py jtag_interface.yaml --dest_dir=yaml_jtag_output`
+
 
 **Output:**
 
