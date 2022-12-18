@@ -297,6 +297,14 @@ The configuration variables related to JTAG protocol is shown in below snippet
          type: "bit"
          value: '1'
 
+
+ ****Built-in Analysis Port****
+
+
+Each UVMF agent contains an analysis_export named monitored_ap. Information observed during the protocol transfer by the monitor BFM are sent to the monitor class. The monitor class places the information within a UVM sequence item. The sequence item is then broadcasted from the agent’s
+analysis_port named `monitored_ap.`
+
+
 **Output:**
 
 ![jtag_output](https://user-images.githubusercontent.com/110448056/208287959-586b81c7-3c89-4a70-a06b-d5a8851a4d6e.png)
@@ -476,12 +484,3 @@ generated.
 transaction-level simulation activities. This package is used by the driver/monitor BFMs.
 
 
-
-
-
-
- ****Built-in Analysis Port****
-
-
-Each UVMF agent contains an analysis_export named monitored_ap. Information observed during the protocol transfer by the monitor BFM are sent to the monitor class. The monitor class places the information within a UVM sequence item. The sequence item is then broadcasted from the agent’s
-analysis_port named `monitored_ap.`
