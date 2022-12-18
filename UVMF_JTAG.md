@@ -140,8 +140,7 @@ Classes: Transaction, interface level sequence base, random sequence, coverage, 
 • BFMs: Driver and monitor.  
 
 ## JTAG interface Connection with TB
-![Untitled Diagram (22)](https://user-images.githubusercontent.com/110412474/208255765-0977f7c7-4bc5-49fb-8b7f-7816ffc9da21.jpg)
-
+![JTAG](https://user-images.githubusercontent.com/110484152/208293833-58c523ad-fae7-4bf3-88a0-dc1524df5593.png)
                                           Fig 6: JTAG interface Connection with TB 
 
 The fig shows the port declaration with respect to the testbench.
