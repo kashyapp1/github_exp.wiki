@@ -315,6 +315,61 @@ Above figure shows the files generated in src/ folder by running the jtag_interf
 * This file contains the signal interface for the agent. User can optionally add protocol assertions in
 here.
 
+**code snippet**
+
+```
+import uvmf_base_pkg_hdl::*;
+import jtag_pkg_hdl::*;
+
+interface  jtag_if 
+
+  (
+  input tri clk, 
+  input tri rst,
+  inout tri  tck,
+  inout tri  tms,
+  inout tri  tdi,
+  inout tri  tdo
+  );
+
+modport monitor_port 
+  (
+  input clk,
+  input rst,
+  input tck,
+  input tms,
+  input tdi,
+  input tdo
+  );
+
+modport initiator_port 
+  (
+  input clk,
+  input rst,
+  output tck,
+  output tms,
+  output tdi,
+  input tdo
+  );
+
+modport responder_port 
+  (
+  input clk,
+  input rst,  
+  input tck,
+  input tms,
+  input tdi,
+  output tdo
+  );
+  
+
+// pragma uvmf custom interface_item_additional begin
+// pragma uvmf custom interface_item_additional end
+
+endinterface
+
+```
+
 ### jtag_agent.svh
 * agent class code in uvm is defined in this file.
 
@@ -363,6 +418,21 @@ endclass
 
 ### jtag_configuration.svh
 * this file has the agent configuration class and agent configuration will be done here. 
+
+
+**code snippet**
+
+```
+class jtag_configuration  extends uvmf_parameterized_agent_configuration_base #(
+      .DRIVER_BFM_BIND_T(virtual jtag_driver_bfm ),
+      .MONITOR_BFM_BIND_T( virtual jtag_monitor_bfm ));
+
+  `uvm_object_utils( jtag_configuration )
+
+  bit is_active = 1;
+  int no_of_slaves = 1;
+  bit has_coverage = 1;
+```
 
 ### jtag_driver.svh
 * Driver class to be instantiated in the agent.
