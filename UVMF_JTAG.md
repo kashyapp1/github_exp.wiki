@@ -75,3 +75,9 @@ In configuration variable, we can declare the conditions, declare the no of slav
 ![jtag_diagram](https://user-images.githubusercontent.com/110448382/208283639-f5fb1eb6-9844-4dd0-87a7-997698d0ea74.png)
 
                                 Figure : jtag block diagram
+
+ ****Built-in Analysis Port****
+
+
+Each UVMF agent contains an analysis_export named monitored_ap. Information observed during the protocol transfer by the monitor BFM are sent to the monitor class. The monitor class places the information within a UVM sequence item. The sequence item is then broadcasted from the agent’s
+analysis_port named `monitored_ap.`
