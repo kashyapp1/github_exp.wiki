@@ -68,3 +68,10 @@ The clock and reset are used in the interface agent as 'clk' and 'rst' is a acti
 In the port declaration we declare the input and output signal of JTAG in perspective of Jtag_testbench
 In transaction variable we can declare the signals that can used across any class it is like a transaction item
 In configuration variable, we can declare the conditions, declare the no of slaves.
+
+
+**Jtag Block Diagram :**
+
+![jtag_diagram](https://user-images.githubusercontent.com/110448382/208283639-f5fb1eb6-9844-4dd0-87a7-997698d0ea74.png)
+
+                                Figure : jtag block diagram
