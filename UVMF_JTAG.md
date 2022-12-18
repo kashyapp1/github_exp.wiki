@@ -318,6 +318,49 @@ here.
 ### jtag_agent.svh
 * agent class code in uvm is defined in this file.
 
+**code snippet**
+
+```
+class jtag_agent  extends uvmf_parameterized_agent #(
+                    .CONFIG_T(jtag_configuration ),
+                    .DRIVER_T(jtag_driver ),
+                    .MONITOR_T(jtag_monitor ),
+                    .COVERAGE_T(jtag_transaction_coverage ),
+                    .TRANS_T(jtag_transaction )
+                    );
+
+  `uvm_component_utils( jtag_agent )
+
+// pragma uvmf custom class_item_additional begin
+// pragma uvmf custom class_item_additional end
+
+// ****************************************************************************
+// FUNCTION : new()
+// This function is the standard SystemVerilog constructor.
+//
+  function new( string name = "", uvm_component parent = null );
+    super.new( name, parent );
+  endfunction
+
+// ****************************************************************************
+  // FUNCTION: build_phase
+  virtual function void build_phase(uvm_phase phase);
+// pragma uvmf custom build_phase_pre_super begin
+// pragma uvmf custom build_phase_pre_super end
+    super.build_phase(phase);
+    if (configuration.active_passive == ACTIVE) begin
+      // Place sequencer handle into configuration object
+      // so that it may be retrieved from configuration 
+      // rather than using uvm_config_db
+      configuration.sequencer = this.sequencer;
+    end
+  endfunction
+  
+endclass
+
+```
+
+
 ### jtag_configuration.svh
 * this file has the agent configuration class and agent configuration will be done here. 
 
