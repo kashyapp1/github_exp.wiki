@@ -141,7 +141,8 @@ Classes: Transaction, interface level sequence base, random sequence, coverage, 
 
 ## JTAG interface Connection with TB
 ![JTAG](https://user-images.githubusercontent.com/110484152/208293833-58c523ad-fae7-4bf3-88a0-dc1524df5593.png)
-                                          Fig 6: JTAG interface Connection with TB 
+                                        
+                                                 Fig 6: JTAG interface Connection with TB 
 
 The fig shows the port declaration with respect to the testbench.
 
