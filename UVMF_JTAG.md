@@ -146,7 +146,7 @@ Classes: Transaction, interface level sequence base, random sequence, coverage, 
 
 The fig shows the port declaration with respect to the testbench.
 
-# YAML JTAG interface structure code snippet
+## YAML JTAG interface structure code snippet
 
   
      uvmf:
@@ -200,7 +200,7 @@ The fig shows the port declaration with respect to the testbench.
 The above code shows the code structure of the YAML JTAG interface structure it is found in the directory UVMF_JTAG with the file name jtag_interface.yaml
 
 **Interfaces:**    
-The Interface as the "jtag" namely it is used to hold the data information or signals related to JTAG.  
+Under Interface we declare the "jtag" interafce, it is used to hold the data information or signals related to JTAG.  
 
 **clock**  
 Identifies the primary clock to be used in the interface agent as ‘clk’.
@@ -212,7 +212,9 @@ Name of primary reset.
 Identifies the primary reset to be used in the interface agent as ‘rst’ with active low polarity. if reset_assertion_level is true then it is active high polarity else active low.
 
 **veloce_ready**   
-Run a Testbench simulation with HDL components running on the Veloce emulator.
+Run a Testbench simulation with HDL components running on the Veloce emulator.If the veloce_ready section is set to True
+in the interface YAML file, the generated interface is ready for use in simulation
+and emulation.
 
 **ports:**  
 Defines a port definition for use in an interface wire bundle. port declaration we declare the input and output signal of JTAG in perspective of Jtag_testbench.
@@ -224,7 +226,7 @@ code_structure:
         width: "width"  
         dir: "dir"  
 
-- name: describes the names of the protocol related signals for example JTAG the signals are TCK,TMS,TDO and TDI
+- name: describes the names of the protocol related signals for example JTAG signals are TCK,TMS,TDO and TDI
 - width: Related to the range of the signal. 
 - dir: Describe the direction of the signal.
 
@@ -297,12 +299,15 @@ The configuration variables related to JTAG protocol is shown in below snippet
          type: "bit"
          value: '1'
 
+---
 
 **Built-in Analysis Port**
 
 
 Each UVMF agent contains an analysis_export named monitored_ap. Information observed during the protocol transfer by the monitor BFM are sent to the monitor class. The monitor class places the information within a UVM sequence item. The sequence item is then broadcasted from the agent’s
 analysis_port named `monitored_ap.`
+
+---
 
 ## Step to generate UVMF code
 
