@@ -220,9 +220,9 @@ Defines a port definition for use in an interface wire bundle. port declaration 
 code_structure:
      
      ports:
-     name: "name"  
-     width: "width"  
-     dir: "dir"  
+      - name: "name"  
+        width: "width"  
+        dir: "dir"  
 
 - name: describes the names of the protocol related signals for example JTAG the signals are TCK,TMS,TDO and TDI
 - width: Related to the range of the signal. 
@@ -250,8 +250,9 @@ The port declaration related to JTAG protocol is shown in below snippet
 code_structure:  
          
          transaction_vars:
-         name: "<name>"
-         type: "<type>"
+          - name: "<name>"
+            type: "<type>"
+
 -name: related to the name of the signal
 -type: Related to the type of data example: int_type, bit_type, byte_type
 
