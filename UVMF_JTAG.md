@@ -160,18 +160,18 @@ The fig shows the port declaration with respect to the testbench.
 
       #port declaration
        ports:
-       - name: "tck"
-         dir: "output"
-         width: "1"
-       - name: "tms"
-         dir: "output"
-         width: "1"
-       - name: "tdi"
-         dir: "output"
-         width: "1"
-       - name: "tdo"
-         dir: "input"
-         width: "1"
+        - name: "tck"
+          dir: "output"
+          width: "1"
+        - name: "tms"
+          dir: "output"
+          width: "1"
+        - name: "tdi"
+          dir: "output"
+          width: "1"
+        - name: "tdo"
+          dir: "input"
+          width: "1"
 
      #transaction variables
       transaction_vars:
