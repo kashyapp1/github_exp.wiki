@@ -67,8 +67,8 @@
 * As shown in the diagram there are one subsystem with two blocks and one another block 3 making the whole system.
 * this is the final system level diagram and it has all the blocks interfaces which can be made by reusing the subsystem environment and block 3 environment.
 * Associated files with it:  
-         1. system.yaml
-         2. system_utils.yaml
+         1. system.yaml  
+         2. system_utils.yaml  
 
 
 
