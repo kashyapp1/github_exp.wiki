@@ -38,6 +38,8 @@
 * Associated bench files with block 1:    
        1. block_3_bench.yaml
 
+---
+
 # Subsystem Level UVMF TB Description:
 
 * The below diagram shows the subsystem level structure consists of blocks present in the project.
@@ -47,5 +49,26 @@
                                  Fig.2 Subsystem of different two blocks
 
 * As shown in the diagram there are two blocks present in the subsystem level architechure and different blocks has different different interfaces connected to it to transfer of the data.
-* for the given subsystem apb, axi are acts as an master interfaces and wishbone is acts as slave interface.
+* For the given subsystem apb, axi are acts as a master interfaces and wishbone is acts as slave interface.
+* Associated files with it:  
+        1. subsystem.yaml  
+        2. subsystem_utils.yaml  
+
+---
+
+# System Level UVMF TB Description:
+
+* The below diagram shows the system level structure consists of 3 blocks present in the project with subsystem.
+
+![WhatsApp Image 2022-12-25 at 12 17 46 AM](https://user-images.githubusercontent.com/110448056/209478722-a70657ce-a4b9-48f3-9534-9ce93a29a700.jpeg)
+
+                    Fig.3 System level diagram
+
+* As shown in the diagram there are one subsystem with two blocks and one another block 3 making the whole system.
+* this is the final system level diagram and it has all the blocks interfaces which can be made by reusing the subsystem environment and block 3 environment.
+* Associated files with it:  
+         1. system.yaml
+         2. system_utils.yaml
+
+
 
