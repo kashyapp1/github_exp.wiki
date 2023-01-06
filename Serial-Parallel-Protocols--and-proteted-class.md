@@ -53,6 +53,8 @@ Example: Computer to Computer | Example: Computer to multifunction printer
 * If distance is more, data loss may happen.   
 * UART uses 128B/130B encoding for data transmission  
 
+---
+
 **Parallel Protocol**     
 * Parallel Synchronous protocol  
 * Parallel Asynchronous protocol  
@@ -64,6 +66,8 @@ Example: Computer to Computer | Example: Computer to multifunction printer
 **Parallel Asynchronous protocol - AXI protocol**  
 * Burst based transaction  
 * Full duplex Communication    
+
+---
 
 13. Protected variables can be get by other classes.  
 
