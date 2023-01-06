@@ -35,10 +35,9 @@ Example: Computer to Computer | Example: Computer to multifunction printer
 
 **Serial protocol divided into  two types:**  
 * Serial synchronous protocol  
-* Serial asynchronous protocol - UART   
+* Serial asynchronous protocol     
 
 **Serial synchronous protocol - SPI protocol**
-SPI Protocol  
 * Used for longer distance   
 * Communication done with outside chip.  
 * Master and slave have different clocks because both are working in different chip.  
@@ -48,7 +47,7 @@ Limitation
 
 **Serial asynchronous protocol - UART**   
 * UART communication happens between single line.  
-* Full duplex Ccommunication  
+* Full duplex communication  
 * UART has start bit and stop bit to indicate when the data transfer done.  
 * High speed communication protocol  
 * If distance is more, data loss may happen.   
