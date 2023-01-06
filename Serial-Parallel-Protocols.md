@@ -42,7 +42,7 @@ Example: Computer to Computer | Example: Computer to multifunction printer
 * Communication done with outside chip.  
 * Master and slave have different clocks because both are working in different chip.  
 
-Limitation  
+**Limitation**  
 * serial synchronous protocol cannot be used for more distance.    
 
 **Serial asynchronous protocol - UART**   
