@@ -69,7 +69,8 @@ Example: Computer to Computer | Example: Computer to multifunction printer
 
 Protected variables can be assessed by using set() and get() method. In parent class protected (variable) should set.(variable) and we can access that variable in child class using get.(variable).  
 
-Example:     
+Example: 
+    
        class fruit;  
        rand apple;  
        rand orange;  
